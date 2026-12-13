@@ -6,8 +6,8 @@ Low-cost, offline wheat-storage monitor built on an ESP32. It watches 6 temperat
 
 Team: Team Archons | Rohit Kumar, Suraj Kumar, Chandan Kumar | Government Engineering College, Vaishali
 
-![Prototype setup](docs/photos_v1/setup.jpg)
-![Phone dashboard](docs/photos_v1/dashboard.jpg)
+![Prototype setup](docs/photos_v1/setup.jpeg)
+![Phone dashboard](docs/photos_v1/dashboard.jpeg)
 
 ## What it does
 
